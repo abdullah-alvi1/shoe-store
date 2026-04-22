@@ -1,0 +1,33 @@
+@import "tailwindcss";
+.nav-link {
+  @apply relative text-gray-700 font-medium cursor-pointer transition duration-300
+         hover:text-indigo-600 after:absolute after:left-0 after:-bottom-1
+         after:w-0 after:h-[2px] after:bg-indigo-600 after:transition-all
+         hover:after:w-full;
+}
+
+.dropdown-item {
+  @apply block px-4 py-2 text-sm text-gray-600 border-b
+         hover:bg-indigo-50 hover:text-indigo-600 cursor-pointer;
+}
+
+.icon-style {
+  @apply text-gray-600 hover:text-indigo-600 cursor-pointer transition transform hover:scale-110;
+}
+
+.sidebar-link {
+  @apply block pb-3 border-b text-gray-700 hover:text-indigo-600 transition cursor-pointer;
+}
+
+.submenu-link {
+  @apply text-gray-700 hover:text-indigo-600 transition transform hover:translate-x-1 cursor-pointer;
+}
+@theme{
+  --font-nunito: 'Nunito', sans-serif;
+  --font-roboto: 'Roboto Flex', sans-serif;
+  --font-jost: 'Jost', sans-serif;
+  --font-archivo: 'Archivo', sans-serif;
+  --font-Bitcount: "Bitcount Prop Single Ink", system-ui;
+  --font-Quintessential    : "Quintessential", serif;
+
+}
